@@ -7,6 +7,6 @@ write your name and tap the button.
 Only Chrome
 
 ### result
-Click(Result)
+[Click](Result)
 
 
